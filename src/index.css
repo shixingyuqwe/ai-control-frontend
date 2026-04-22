@@ -1,0 +1,15 @@
+@import 'tailwindcss' layer(utilities);
+
+/* Custom base styles — placed outside Tailwind layers to avoid preflight conflicts with antd */
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100vh;
+}
